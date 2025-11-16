@@ -1,0 +1,2 @@
+rootProject.name = 'CryptoHalalTrade'
+include ':app'
